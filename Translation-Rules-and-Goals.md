@@ -25,3 +25,5 @@ When you're translating, here are some common things to look out for:
     - ✔️ "I guess I'll just... do it."
     - ❌ "I guess I'll just...do it."
   - _Usually_, shorter is sweeter. There's no need to fill in all three lines by being overly verbose with your words.
+
+Checking these yourself will make things much easier on the person approving your string. Approving is a very time consuming process that can take 30 seconds or 5 minutes to review, depending on mistakes that were made. If you're making a change to a string, the original was probably not great, so the reviewer has to see why you changed it as well as check for string accuracy -- and this is all with almost no context.
