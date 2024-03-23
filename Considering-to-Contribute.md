@@ -1,0 +1,11 @@
+Thanks for considering to contribute. If you're willing, there is lots of work to do!
+
+This project is focused on an English [fan translation](https://en.wikipedia.org/wiki/Fan_translation) of DQX. None of us translate for a living; it's just a side project that a lot of us are passionate about. Being able to understand Japanese isn't required to help with this project (though it will certainly help). No coding experience is required to help, but there are some core things you need to know. If you've ever worked on a fan translation project for other games, some of these rules will feel familiar.
+
+We use [Weblate](https://weblate.org/en/) as our translation platform, where we update the targeted strings through a webpage, which the changes are then pushed back into this repository at an chosen interval. Once the changes have been sent to GitHub, we build our nightly modded DAT off of the translations here, which is then attached to the [dqxclarity](https://github.com/dqx-translation-project/dqxclarity/releases/latest) assets section. Nice and streamlined.
+
+For the scope of this project, there are a few **hundred thousand** strings to be translated. This game has a massive amount of text. It's an MMORPG with more than 10 years of content. Just about the entire project has been passed through machine translation at least once and then we go back through and fix the strings up to make them more coherent in English.
+
+As for progress, a human being has touched the entirety of the main story for versions 1-6. We tend to focus on making sure the more visible strings are translated first (skills, items, events, menus), while many of the side stories tend take a backseat. Most of the vocation quests need work, as well as most of the side stories (gaidens). For tracking this progress, we're currently using a Google spreadsheet that is only distributed amongst other translators at this time.
+
+If you're still here and interested, please join the DQX WW [Discord](https://discord.gg/dragonquestx) and post a request in the #translations channel. We'll get you set up with a Weblate account so you can help contribute.
