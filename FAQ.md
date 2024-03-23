@@ -1,0 +1,15 @@
+## Do I need to know any Japanese?
+
+It certainly helps, but it's far from required. Very much the opposite, in fact: most of the people working on this project right now aren't fluent in Japanese. Having an idea of the basics such as simple grammar or being able to read hiragana and katakana is helpful, but not necessary for helping out.
+
+That might be surprising or even disheartening for some people. Doesn't the absence of Japanese-fluent translators hurt the quality of the translation? And the answer is - yes. This is not, never has been, and never will be an attempt at a professional-level localization. We're a bunch of English-speaking fans who want to make this game accessible to people who otherwise would never have had the chance to play it, using the tools and skills available to us. We will never, ever achieve the same level of quality that a professional translation team - or even an amateur team who are fluent in the language - would be able to produce by merely editing machine translated text. With that said, however, we still think that the work that we're doing is worthwhile, and we believe that we have still been able to put together something that people will be able to enjoy.
+
+## Where do I start?
+
+Anywhere you like! Any file marked in red on the Google Spreadsheet is open game. If you're unsure or just looking for recommendations, you can reach out to the other translators on the Discord server. For those interested in cut scenes, check out the "Sidestories" tab. For those interested in working on menus, side content, items, names, and everything else, reach out to either Shobu (shobublaze) or SuperFam (superfam84) on the DQX WW [Discord server](https://discord.gg/dragonquestx) for a recommendation on which file to start with. Ultimately though, what you work on is entirely up to you.
+
+## Should I use accents in my translations like in the official text?
+
+Not unless an equivalent accent is present in the original text. Most of the accents in the English Dragon Quest localizations are a creative liberty taken by the official localization team. While this approach has its merits, it's not a good fit for this project. For one, it would mean jumping back and forth between accent-heavy hand-translated scenes and machine translation, which would be jarring for the player. It would also make the process of translating much slower as a whole, which isn't practical in a game with as much text as DQX.
+
+That said, overly-literal translation is not our goal. If you want to throw in an occasional pun that isn't in the original text but seems too good to pass up, go nuts. Additionally, don't be afraid to restructure sentences to sound more natural. Japanese and English grammar are incredibly different from one another, and sentences translated too literally will often come across as stiff or unnatural. If you come across a situation where a sentence could be reworded in a way that sounds more natural to you while still conveying the original meaning and intent, don't be afraid to make that change.
