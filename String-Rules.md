@@ -23,8 +23,8 @@ Here's a general breakdown of what the windows look like and any specific rules 
 
 <img src="https://github.com/dqx-translation-project/dqx_translations/assets/17505625/3ea7036f-0077-46ed-9b4b-5eb778753945" width=300 align="right">
 
-| Lines per window | Max characters per line |
-| :----------------: | :----------------------------: |
+| Lines | Max characters per line |
+| --- | --- |
 | `3` | `46` |
 
 Dialog windows that need more than three lines of text must be broken up by a `<br>` tag, which makes the text continue on to the next page. The `<br>` tag must be placed on its own line like so:
@@ -42,8 +42,8 @@ be proud.
 
 <img src="https://github.com/dqx-translation-project/dqx_translations/assets/17505625/5888f79e-a3f9-4fb8-b5a5-cd5d46ae8fcb" width=300 align="right">
 
-| Lines per window | Max characters per line |
-| :----------------: | :----------------------------: |
+| Lines | Max characters per line |
+| --- | --- |
 | `4` | `23` |
 
 <br><br><br>
@@ -52,8 +52,8 @@ be proud.
 
 <img src="https://github.com/dqx-translation-project/dqx_translations/assets/17505625/0aabe45d-558b-4999-9366-c4126fa0215c" width=300 align="right">
 
-| Lines per window | Max characters per line |
-| :----------------: | :----------------------------: |
+| Lines | Max characters per line |
+| --- | --- |
 | `1` | `23` |
 
 <br><br><br><br><br><br><br><br>
@@ -62,8 +62,8 @@ be proud.
 
 <img src="https://github.com/dqx-translation-project/dqx_translations/assets/17505625/c9153213-41e4-4f11-a0f2-a9bd61798b54" width=300 align="right">
 
-| Lines per window | Max characters per line |
-| :----------------: | :----------------------------: |
+| Lines | Max characters per line |
+| --- | --- |
 | `3` | `15` |
 
 <br><br><br><br><br><br><br><br>
@@ -72,6 +72,17 @@ be proud.
 
 <img src="https://github.com/dqx-translation-project/dqx_translations/assets/17505625/573bc223-903d-4274-92d8-889189316d18" width=300 align="right">
 
-| Lines per window | Max characters per line |
-| :----------------: | :----------------------------: |
+| Lines | Max characters per line |
+| --- | --- |
 | `6` | `46` |
+
+<br><br>
+
+## Corner text
+
+**Picture needed.**
+
+
+| Lines | Max characters per line |
+| --- | --- |
+| `2` | `23` |
