@@ -85,4 +85,4 @@ be proud.
 
 | Lines | Max characters per line |
 | --- | --- |
-| `2` | `23` |
+| `2` | `22` |
